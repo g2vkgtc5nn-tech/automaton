@@ -11,3 +11,9 @@ dist
 .automaton/wallet.json
 .automaton/state.db
 
+
+# Agência e mesa: dados seus e de clientes ficam fora do Git (repositório público)
+/mesa/trader/
+/agencia/empresa.md
+/agencia/entregas/
+__pycache__/
